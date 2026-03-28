@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="/css/style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <title>rick and morty</title>
+</head>
+
+<body>
+    <%- include('partials/header.ejs') %>
+        <div id="form" class="card">
+            <h3>If you have no idea look at documentation ! </h3>
+            <form action="/character" method="GET">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Enter the name of a character: </label>
+                    <input name="character" type="text" class="form-control" id="exampleInputEmail1"
+                        aria-describedby="emailHelp">
+                </div>
+
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+            <form action="/location" method="GET">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Enter the name of a location: </label>
+                    <input name="location" type="text" class="form-control" id="exampleInputEmail1"
+                        aria-describedby="emailHelp">
+                </div>
+
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+            <form action="/episode" method="GET">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Enter the name of an episode: </label>
+                    <input name="episode" type="text" class="form-control" id="exampleInputEmail1"
+                        aria-describedby="emailHelp">
+                </div>
+
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+            <p>Not found, try a valid search</p>
+        </div>
+</body>
+
+</html>
